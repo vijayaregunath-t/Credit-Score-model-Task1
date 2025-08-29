@@ -1,3 +1,21 @@
+
+Project Description
+
+This project focuses on building a Credit Score Prediction Model using Machine Learning techniques. The objective is to classify customers into different risk categories based on their financial and demographic attributes.
+
+Implemented and compared multiple models: Logistic Regression, Decision Tree, and Random Forest.
+
+Evaluated model performance using accuracy, precision, recall, and F1-score.
+
+Achieved the best results with Logistic Regression, obtaining an accuracy of 65.2%.
+
+Data preprocessing steps included handling missing values, feature encoding, and cleaning.
+
+Results can help financial institutions in assessing creditworthiness and minimizing risks.
+
+This serves as a beginner-level machine learning classification project, demonstrating the application of supervised learning models on real-world credit data.
+
+
 # Credit Score Model
 
 This is a machine learning mini-project that predicts **loan default** using applicant financial and loan data.  
